@@ -92,3 +92,37 @@ A weekly reward system will also be in place. This will work similarly to how pa
 #### Platform
 The platform of the system will be set up to be controlled by the parents. This can be done through their smartphone or a computer. Through this they will have the ability to set tasks and rewards for certain days of the week and monitor their child’s progress/performance. 
 As a large group of children still don’t have access to smartphones, it is expected that they will have to use whatever systems their parents give them access to (Potentially their phone, probably the home computer e.t.c).
+
+
+Fig 1.1: Plan of Work Summary
+| week        | Week start date           | Task  | Deliverable |
+| ------------- |-------------| -----|
+| 8    | 10 September |Further development of project requirements |-|
+| 9      | 17 September      |   Low fidelity prototype development, testing with gatekeepers of target audience (parents) |Progress update stand-up|
+| 10 | 1 October      |    Development of functional prototype |-|
+| 11 | 8 October     |   Iteration, user testing and development of promotional materials for showcase |Progress update stand-up|
+| 12 | 15 October      |    "" |-|
+| 13 | 22 October      |    Final prototype |Showcase|
+
+Further development of project requirements:
+The development of accurate requirements will help us to identify potential problems and begin developing solutions early. This will be achieved through the combination of domain research, initial user testing and data analysis. 
+
+This phase will also include the initial design of a low-fidelity prototype (wireframes/sketches, workflow diagrams, scope and detail).
+
+Low fidelity prototype development, testing with gatekeepers of target audience (parents):
+Using the initial designs from the previous phase, in combination with initial user feedback, our team will develop a low-fidelity prototype to test with the parents of our target audience. An inVision prototype provides a basic interactive prototype that can demonstrate mock functionality, and will work well for this iteration.
+
+Testing with gatekeepers will also be organised and conducted within this phase.
+
+Development of functional prototype:
+Using the feedback from testing with gatekeepers, the next prototype will be developed. This will involve some data analysis to ascertain the best route to proceed down. SCORE analysis will be conducted again, to determine the effectiveness of the current iteration and identify potential challenges to the development of the next. 
+
+Iteration, user testing and development of promotional materials for showcase [2 WEEKS]:
+This phase will be conducted as a loop, repeating as many times as necessary to establish an appropriate prototype that demonstrates the major functionalities of our project. We estimate that this process will take around 2 weeks, however this figure is subject to change.
+
+Each “loop” will consist of two phases; prototyping and testing. Each loop begins with designing and developing a prototype, followed by testing and evaluating results. Prototypes in this phase will most likely be vertical in scope, allowing for testing of specific features in isolation.
+
+Alongside this prototyping loop, promotional materials will be designed and developed to accompany our final prototype in the product showcase.
+
+Final prototype:
+The final phase of this project will be dedicated to preparing for the product showcase, fixing any potential bugs in the system and developing any promotional materials that were not completed in the previous phase. 
