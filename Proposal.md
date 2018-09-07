@@ -95,6 +95,8 @@ As a large group of children still don’t have access to smartphones, it is exp
 
 # Plan of Work
 
+![PLAN OF WORK SUMMARY](https://i.imgur.com/maoBRFx.png)
+
 Further development of project requirements:
 The development of accurate requirements will help us to identify potential problems and begin developing solutions early. This will be achieved through the combination of domain research, initial user testing and data analysis. 
 
