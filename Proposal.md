@@ -126,3 +126,74 @@ Alongside this prototyping loop, promotional materials will be designed and deve
 
 Final prototype:
 The final phase of this project will be dedicated to preparing for the product showcase, fixing any potential bugs in the system and developing any promotional materials that were not completed in the previous phase. 
+
+
+
+SCORE Analysis of project
+The following SCORE analysis aims to identify the key aspects of our team, 
+
+Strengths (Team) - What does our team bring to this project that is unique and of benefit?
+Strong overall background in design and user experience (3/4 team members)
+Strong communication skills, both verbal and textual (4/4 team members)
+Experience with front end development (4/4 team members)
+Experience with iterative and rapid prototyping methodologies (4/4 team members)
+Experience with group driven work, collaboration and integration (4/4 team members)
+Strong background in developing appropriate documentation (3/4 team members)
+
+Strengths (Project) - What aspects of this project do we have strong support (resources, time, users)
+Distinct target audience (high school aged children with a gaming related disorder)
+Access to gatekeepers of target audience (through external means and through the university)
+Access to resources and facilities for prototype development (through course staff)
+
+Challenges (Team) - What aspects of our team as a whole may become problematic later in development?
+Varied experience with back-end programming and networking (1/4 team members)
+Varied experience with developing in certain form factors (Unity3D, Mobile)
+Varied levels of experience with children within the team (2/4 team members)
+
+Challenges (Project) - What are some of the potential issues that the project may face in its current form?
+Multiplayer functionality
+“Battle mode” game mechanic
+Unlockable “heroes”
+Accessibility to target audience
+Time constraints for development
+
+Options (Opportunities and Risks) - What options exist as a part of this project and it’s scope?
+Testing with gatekeepers (identified risk(s): may provide a skewed perspective of the problem space, parents have strong biases about their children’s behaviour)
+Testing with target audience (identified risk(s): working with children)
+Form factors
+Game mechanics
+Design methodology
+Level of prototype functionality/simulation
+Design of “Energy” system
+Design of reward system
+
+Responses (External) - How might users and associated parties react to this product?
+Positivity from parents/guardians since it might help regulate the usage
+Resentment from the addicts 
+
+Effectiveness - Is the prototype effective within the context? 
+Must consider the following:
+Efficiency
+Reliability
+Elegancy
+Appropriateness 
+Integration
+Must be considered with each iteration of the prototype
+
+Bibliography
+
+Byford, S. (2018, March 16). PUBG on your phone is better than you’d expect. Retrieved September 7, 2018, from https://www.theverge.com/2018/3/16/17128526/pubg-mobile-hands-on-review-vs-xbox-fortnite
+
+Wei, H., Wu, N., Wang, T., Zhou, Z., Cui, N., Xu, L., & Yang, X. (2017). Be loyal but not addicted: Effect of online game social migration on game loyalty and addiction. Journal of Consumer Behaviour, 16(4), 343–351. https://doi.org/10.1002/cb.1637
+
+WHO | Gaming disorder. (2018). Retrieved September 6, 2018, from http://www.who.int/features/qa/gaming-disorder/en/
+
+Alexander Cowan (n.d.). Making Your Product a Habit: The Hook Framework. Retrieved September 7, 2018, from https://www.alexandercowan.com/the-hook-framework/
+
+Norman, D. A. (2004). Chapter 1: Attractive Things Work Better. In Emotional  Design: Why we love (or hate) everyday things (pp. 17–33). New York, NY, USA: Basic Books.
+
+Rooij, A. J. V., Schoenmakers, T. M., Vermulst, A. A., Eijnden, R. J. J. M. V. D., & Mheen, D. V. D. (2011). Online video game addiction: identification of addicted adolescent gamers. Addiction, 106(1), 205–212. https://doi.org/10.1111/j.1360-0443.2010.03104.x
+KARAPETSAS, A. V., KARAPETSAS, V. A., ZYGOURIS, N. X., & FOTIS, I. (2014). INTERNET GAMING ADDICTION. REASONS, DIAGNOSIS, PREVENTION AND TREATMENT, 5. 
+Brand, J. E. (2012). 
+Digital Australia 2012.
+
