@@ -93,16 +93,7 @@ A weekly reward system will also be in place. This will work similarly to how pa
 The platform of the system will be set up to be controlled by the parents. This can be done through their smartphone or a computer. Through this they will have the ability to set tasks and rewards for certain days of the week and monitor their child’s progress/performance. 
 As a large group of children still don’t have access to smartphones, it is expected that they will have to use whatever systems their parents give them access to (Potentially their phone, probably the home computer e.t.c).
 
-
-Fig 1.1: Plan of Work Summary
-| week        | Week start date           | Task  | Deliverable |
-| ------------- |-------------| -----|
-| 8    | 10 September |Further development of project requirements |-|
-| 9      | 17 September      |   Low fidelity prototype development, testing with gatekeepers of target audience (parents) |Progress update stand-up|
-| 10 | 1 October      |    Development of functional prototype |-|
-| 11 | 8 October     |   Iteration, user testing and development of promotional materials for showcase |Progress update stand-up|
-| 12 | 15 October      |    "" |-|
-| 13 | 22 October      |    Final prototype |Showcase|
+# Plan of Work
 
 Further development of project requirements:
 The development of accurate requirements will help us to identify potential problems and begin developing solutions early. This will be achieved through the combination of domain research, initial user testing and data analysis. 
