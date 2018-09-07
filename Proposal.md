@@ -127,6 +127,63 @@ Alongside this prototyping loop, promotional materials will be designed and deve
 Final prototype:
 The final phase of this project will be dedicated to preparing for the product showcase, fixing any potential bugs in the system and developing any promotional materials that were not completed in the previous phase. 
 
+Team
+
+Introduction: As a computer science major, I have always been interested in games, and their relation to their users. I wish to learn more about how games can lead to addiction, as it is useful to know how to prevent it.
+
+Skills: Front-end, HCI, Databases
+
+Goals: Improve programming
+
+Strengths: Teamwork, Front-end Programming, Personal Relations 
+
+Weaknesses: Design, May get overwhelmed by too many tasks
+
+Sander Zandi
+Computer Science
+
+
+
+Introduction: I am a designer who is fascinated with the video game industry and the social impacts (both positive and negative) that video games have had. The topic of gaming addiction is close to me, as someone who enjoys a healthy relationship with video games but has experienced the addictive nature of certain games first hand. I strongly believe it is a topic that must be handled carefully as to not perpetuate negative stereotypes about video games as well as ensuring that those affected by video game addiction can get help. 
+
+Skills: UX Design, HCI, Front-end Programming, Rapid Prototyping
+
+Goals: Further develop design skills, improve on back-end development
+
+Strengths: Communication, time management, passion for the domain space, public speaking.
+
+Weaknesses: Availability, back-end programming, system networking
+
+Tom Kramer
+Bachelor of Information Technology
+
+Introduction: In my experiences with IT at UQ, I’ve become more and more fascinated with system design. Originally it was my intention to major in software engineering and dual with maths, but I now find the depth and detail that goes into more ‘artistic’ IT work (Games, web design, UX design) far more interesting. That being said, I’m working to find a balance between strong design and a strong understanding of code. I hope that through this project I will be able to develop this balance and come out as both a better coder, and a better designer.
+
+Skills: UX design, rapid prototyping, web design, graphic design
+
+Goals: Improve my ability to develop code, and expand my understanding of design concepts
+
+Strengths: UX design, algorithms, graphic design
+
+Weaknesses: System networking, user testing
+
+Owen Peries
+Bachelor of Information Technology
+
+
+Introduction: As a user experience designer, I’ve always been fascinated by a game’s ability to form strong (and potentially addictive) bonds with its users. I wish to explore this powerful relationship and gain a better understanding of it.   
+
+Skills: Front-end Programming, Back-end Programming, UX Design, HCI, 
+
+Goals: Improve on analysing data and programming 
+
+Strengths: UX Designing, Design Process, Ideation
+
+Weaknesses: Complex back-end programming
+
+Allen Albert
+Multimedia Design
+
 
 
 SCORE Analysis of project
