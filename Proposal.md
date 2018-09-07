@@ -180,7 +180,6 @@ Weaknesses: Complex back-end programming
 
 
 # SCORE Analysis of project
-The following SCORE analysis aims to identify the key aspects of our team, 
 
 ### Strengths (Team) - What does our team bring to this project that is unique and of benefit?
 Strong overall background in design and user experience (3/4 team members)
