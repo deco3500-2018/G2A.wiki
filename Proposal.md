@@ -179,10 +179,10 @@ Weaknesses: Complex back-end programming
 
 
 
-###SCORE Analysis of project
+# SCORE Analysis of project
 The following SCORE analysis aims to identify the key aspects of our team, 
 
-Strengths (Team) - What does our team bring to this project that is unique and of benefit?
+### Strengths (Team) - What does our team bring to this project that is unique and of benefit?
 Strong overall background in design and user experience (3/4 team members)
 Strong communication skills, both verbal and textual (4/4 team members)
 Experience with front end development (4/4 team members)
@@ -190,24 +190,24 @@ Experience with iterative and rapid prototyping methodologies (4/4 team members)
 Experience with group driven work, collaboration and integration (4/4 team members)
 Strong background in developing appropriate documentation (3/4 team members)
 
-Strengths (Project) - What aspects of this project do we have strong support (resources, time, users)
+### Strengths (Project) - What aspects of this project do we have strong support (resources, time, users)
 Distinct target audience (high school aged children with a gaming related disorder)
 Access to gatekeepers of target audience (through external means and through the university)
 Access to resources and facilities for prototype development (through course staff)
 
-Challenges (Team) - What aspects of our team as a whole may become problematic later in development?
+### Challenges (Team) - What aspects of our team as a whole may become problematic later in development?
 Varied experience with back-end programming and networking (1/4 team members)
 Varied experience with developing in certain form factors (Unity3D, Mobile)
 Varied levels of experience with children within the team (2/4 team members)
 
-Challenges (Project) - What are some of the potential issues that the project may face in its current form?
+### Challenges (Project) - What are some of the potential issues that the project may face in its current form?
 Multiplayer functionality
 “Battle mode” game mechanic
 Unlockable “heroes”
 Accessibility to target audience
 Time constraints for development
 
-Options (Opportunities and Risks) - What options exist as a part of this project and it’s scope?
+### Options (Opportunities and Risks) - What options exist as a part of this project and it’s scope?
 Testing with gatekeepers (identified risk(s): may provide a skewed perspective of the problem space, parents have strong biases about their children’s behaviour)
 Testing with target audience (identified risk(s): working with children)
 Form factors
@@ -217,11 +217,11 @@ Level of prototype functionality/simulation
 Design of “Energy” system
 Design of reward system
 
-Responses (External) - How might users and associated parties react to this product?
+### Responses (External) - How might users and associated parties react to this product?
 Positivity from parents/guardians since it might help regulate the usage
 Resentment from the addicts 
 
-Effectiveness - Is the prototype effective within the context? 
+### Effectiveness - Is the prototype effective within the context? 
 Must consider the following:
 Efficiency
 Reliability
@@ -230,7 +230,7 @@ Appropriateness
 Integration
 Must be considered with each iteration of the prototype
 
-Bibliography
+# Bibliography
 
 Byford, S. (2018, March 16). PUBG on your phone is better than you’d expect. Retrieved September 7, 2018, from https://www.theverge.com/2018/3/16/17128526/pubg-mobile-hands-on-review-vs-xbox-fortnite
 
