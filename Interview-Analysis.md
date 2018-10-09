@@ -15,3 +15,25 @@ Meanwhile, people in the 35-50 age group would have grown up in a time where vid
 It is also worth noting that the only person to give a positive response to gaming was the parent under 25. This parent also expressed their personal interest in gaming, which is something that other older parents did not show.
 
 
+# Time spent gaming
+
+## Hours parents believe their kids play games (Per week)
+|Min|Avg|Max|
+|---|---|---|
+|3|9.4 (7)|20|
+
+The amount of time that kids spend gaming varies extremely. Regardless, people on with less play showed a similar amount of distaste to their child's gaming to that of the higher end. ****
+
+## Hours parents would like their kids to play games
+
+Finding exact numbers for how long parents would like their kids to play games for was difficult. Opinions seem to vary greatly, with no specific weekly values being given. Instead, it varied depending on if it was a weekend/holidays or not, if they have a lot of homework or study to be doing e.t.c. This supports the flexible day-by-day nature of our current planned form. Parents should be determining the amount of game-time that is acceptable.
+
+No parents said that they think any gaming is too much gaming, so it seems that parents have accepted that gaming is a part of their children's lives whether they like it or not. This suggests that parents should find the concept of using controlling gaming acceptable.
+
+# Hobbies and Activities
+
+It appears that heavy or addicted gamers are more likely do drop other commitments to create more time for their gaming. 
+
+Many parents expressed that they would like their kids to have more productive hobbies (such as joining in more social groups (5), learning an instrument (1, 6, 7), or participating in more exercise (2, 3, 4, 7, 8)).
+
+
