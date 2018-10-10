@@ -36,4 +36,10 @@ It appears that heavy or addicted gamers are more likely do drop other commitmen
 
 Many parents expressed that they would like their kids to have more productive hobbies (such as joining in more social groups (5), learning an instrument (1, 6, 7), or participating in more exercise (2, 3, 4, 7, 8)).
 
+# Self Reporting
 
+|% Trust|% Don't Trust|
+|-------|-------------|
+|0%|88% (100%)|
+
+In the case of self-reporting task completion, almost every parent stated that they couldn't entirely trust their kids to entirely report their work.
