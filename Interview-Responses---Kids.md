@@ -115,9 +115,9 @@ Computer. I can’t play games on my phone.
 Yes definitely. I would like play against my friends.
 
 ### Of the functionalities listed for our application, please rate how much you think you would use each one from a scale of 1 to 10, with 10 being the highest:
-a) 4/10
-b) 6/10
-c) 10/10
+##### a) 4/10
+##### b) 6/10
+##### c) 10/10
 
 ### Would you be comfortable sharing your progress in the statistics page?
 Yeah, I think so
@@ -187,9 +187,9 @@ I don’t really mind. Depends on the game really.
 Yeah, I would like to play with my friends.
 
 ### Of the functionalities listed for our application, please rate how much you think you would use each one from a scale of 1 to 10, with 10 being the highest:
-a) 7/10
-b) 5/10
-c) 10/10
+##### a) 7/10
+##### b) 5/10
+##### c) 10/10
 
 ### Would you be comfortable sharing your progress in the statistics page?
 My parents might get angry with me if they see how long I’ve been playing. So no, I don’t want that.
@@ -258,9 +258,9 @@ I would like to play on my laptop because it has a bigger screen
 Yes, I would like to play against my friends
 
 ### Of the functionalities listed for our application, please rate how much you think you would use each one from a scale of 1 to 10, with 10 being the highest:
-a) 7/10
-b) 10/10
-c) 10/10
+##### a) 7/10
+##### b) 10/10
+##### c) 10/10
 
 ### Would you be comfortable sharing your progress in the statistics page?
 Yeah, I think so. 
