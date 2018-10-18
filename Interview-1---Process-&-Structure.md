@@ -11,7 +11,7 @@ As a result, each group should be looked into with a separate set of interview q
 When considering whether parents or children were a priority, it was unanimously agreed upon that parents would be the best group to investigate first. This is due to the fact that they are the instantiating party in the use of our product, so garnering the attention of a parent should be our utmost concern.
 Our questions explored our concept (Defined in our concept proposal here : https://github.com/deco3500-2018/G2A/wiki/Proposal) and the forces which drive it, intending to understand the experiences that parents have with gaming addiction, as well as the successes and failures of their techniques.
 
-These interviews were conducted in public places, where 
+These interviews were conducted in public places, with completely anonymous people. The only prerequisite to answering questions was that they were a parent. Before starting the interview, participants were shown the concept form here : https://github.com/deco3500-2018/G2A/wiki/Participant-Consent-Form
 
 ## Interview Structure & Justification
 
