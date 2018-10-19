@@ -1,6 +1,14 @@
-# Responses
+## Interview Process
 
-## Interview Questions
+As stated in the previous interview section (https://github.com/deco3500-2018/G2A/wiki/Interview-1---Process-&-Structure), the contrasting user-groups that our system is designed for means that there is a need for two separate interviews for parents and children.
+Using our understanding of what parents find acceptable, we have constructed a basic prototype for the child-view of the system. This is to be used in conjunction with the interview below to gain insights from our second user group.
+
+The children user group is expected to be more enamoured with the game-based functions of the system. As a result, the priority of these interviews will be to understand how they feel about gaming, and how we can translate that into our product.
+
+Working with children can be problematic. These interviews were not conducted in a public space. Instead they were only completed with children who were known to the interviewers (IE family members). When conducting these interviews, a consent form was given to the parent (https://github.com/deco3500-2018/G2A/wiki/Parental-Consent-Form) and a simplified version of the original consent form (https://github.com/deco3500-2018/G2A/wiki/Participant-Consent-Form) was given to the child.
+
+
+## Interview Structure & Justification
 
 ### 1. How old are you?
 
