@@ -1,5 +1,3 @@
-# Responses
-
 ## Interview Process
 In order to gather insights into the values and preferences of the users of our system, interviews were conducted in public places. A difficulty with gathering these insights is that our system effectively has two audiences.
 - Children (~12 years)
