@@ -10,6 +10,7 @@ When viewing the battle system, people seemed relatively interested.
 * The 'clear items' button is counter-intuitive. As it's at the bottom (after the last element in the list), it's in the area where a new item should appear. Users often almost pressed this button, thinking it was used to add a new task. Furthermore, the button's colour is green. As green is usually associated with adding things, this only further confuses the user. This is a dangerous issue, as when the user presses the button all tasks are immediately cleared. It would be extremely cumbersome having to replace them all.
 * There is no separate area for the input of rewards. It doesn't make sense, as this means automated rewards wouldn't be able to be given. This was an oversight in the design of the prototype system.
 * Editing doesn't actually edit the task. It puts it back into the input bar. If two different tasks were to be edited, the first one would be lost.
+* Make XP a part of the system, forcing players to complete tasks in order to progress. Without completing tasks, the user's growth will stagnate, and the gameplay will become stale.
 ### Child View
 * The list of tasks doesn't feel like it has purpose. There needs to be something that the tasks do (Maybe tapping them takes you somewhere e.t.c). 
 * Rewards aren't displayed separately to tasks, making it difficult to discern between the two.
@@ -26,5 +27,4 @@ When viewing the battle system, people seemed relatively interested.
 ### Child View
 * Attacks should be given unique names. Each character should only need somewhere between 2 and 4 to seem interesting. The effects could be simple, raising or lowering stats for a number of turns.
 * In the child view, there should be two columns, one for tasks and another for rewards.
-* Leading on from the previous point, children should be able to tap a task and get more information about the rewards available to them.
-* Make XP a part of the system, forcing players to complete tasks in order to progress. Without completing tasks, the user's growth will stagnate, and the gameplay will become stale. 
+* Leading on from the previous point, children should be able to tap a task and get more information about the rewards available to them. 
