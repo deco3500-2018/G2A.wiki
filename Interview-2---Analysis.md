@@ -87,10 +87,11 @@ The average time spent on extra-curricular activities is almost a third lower th
 
 
 # Rewards desired
-71.5% want in-game rewards. 28.5% want real world rewards like money or gifts.
+|In-game|Real World|
+|---------|---------|
+|86%|14%|
 
-# Battle System
-85% of users would really like to play against others through the battle system.
+The vast majority of our interviewees desired in-game rewards (special skins, equipment) over real world rewards (money, gifts). Parents should reward their children with in-game rewards over other kinds.
 
 # Avg. Rating for each Functionalities 
 
@@ -98,6 +99,29 @@ The average time spent on extra-curricular activities is almost a third lower th
 |---------|---------|
 |Task Completion|7.4|
 |Parent-Child Multiplayer|6.4|
-|Child-Child|8.4|
+|Child-Child Multiplayer|8.4|
+
+The Task Completion system has received fairly positive ratings. Considering this functionality is the backbone of our concept, having a good review of it is encouraging.
+
+The Parent-Child multiplayer function received the lowest rating. Children must feel awkward or uncomfortable being forced to play with their parents. However considering the potential benefits for improved relations between parents and children when it comes to gaming, this functionality is worth exploring more at later stages.
+
+As expected, the Child-Child multiplayer function was met with very positive ratings. The interviewees have stated multiple times how much they enjoy playing with their friends, so this function should definitely be implemented to capture the interest of the children.
+
+
+#Resulting Changes to Concept
+
+##Child-Child Multiplayer
+
+It is clear that incorporating a multiplayer functionality to the concept would be highly popular with the children. This functionality is a must have for the concept now.
+
+## In-game Rewards
+
+The interviewees have a strong preference for in-game rewards over anything else. Therefore, the concept must be able to give the children with in-game rewards for completed tasks.
+
+## Mobile Compatibility
+
+Since most of the interviewees prefer mobile gaming to computers, our concept must be accessible from mobile devices.
+
+
  
 
