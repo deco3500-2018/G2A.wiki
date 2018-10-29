@@ -30,6 +30,6 @@
 |---------|---------|
 |Task Completion|7.4|
 |Parent-Child Multiplayer|6.4|
-|Child-Child|7.6|
+|Child-Child|8.4|
  
 
