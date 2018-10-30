@@ -1,6 +1,6 @@
 ## Poster + Set-up
 Poster Link : https://drive.google.com/file/d/1jiv0-cD_UebjCnrIw26CoaTopwkuPfbs/view?usp=sharing
-The prototype is a simple local system. In order to use it, download all relevant files and keep them in the same folder structure. From there, run 'landing.html' in your browser. 
+The prototype is a simple html website. In order to use it, download all relevant files and keep them in the same folder structure. From there, run 'landing.html' in your browser. 
 For the prototype, the parent's pin is set to be '0000'. In order to proceed you need to click confirm (IE don't hit enter).
 
 ## Definition of space
