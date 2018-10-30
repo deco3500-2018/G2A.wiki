@@ -55,6 +55,7 @@ The results of this phase of testing (https://github.com/deco3500-2018/G2A/wiki/
 
 **Allen Albert**
 * Interview 1 Analysis
+* Interview 2 Analysis
 * Showcased Prototype - Stats Page
 * Prepare interview sheets for interviews
 
