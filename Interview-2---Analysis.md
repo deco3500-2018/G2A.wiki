@@ -108,9 +108,9 @@ The Parent-Child multiplayer function received the lowest rating. Children must 
 As expected, the Child-Child multiplayer function was met with very positive ratings. The interviewees have stated multiple times how much they enjoy playing with their friends, so this function should definitely be implemented to capture the interest of the children.
 
 
-#Resulting Changes to Concept
+# Resulting Changes to Concept
 
-##Child-Child Multiplayer
+## Child-Child Multiplayer
 
 It is clear that incorporating a multiplayer functionality to the concept would be highly popular with the children. This functionality is a must have for the concept now.
 
